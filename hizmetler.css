@@ -1,0 +1,337 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f7fc;
+}
+
+/* HEADER */
+
+header{
+background:#0b1f4d;
+padding:20px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+.logo img{
+width:55px;
+height:55px;
+object-fit:contain;
+background:white;
+padding:4px;
+border-radius:50%;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:17px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#8faeff;
+}
+
+/* HİZMETLER */
+
+.services-area{
+padding:90px 60px;
+text-align:center;
+background:#f5f7fc;
+}
+
+.services-area h2{
+font-size:48px;
+color:#0b1f4d;
+margin-bottom:10px;
+}
+
+.service-text{
+font-size:18px;
+color:#666;
+margin-bottom:45px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,320px));
+gap:25px;
+max-width:1900px;
+margin:auto;
+justify-content:center;
+}
+
+.last-row{
+display:flex;
+justify-content:center;
+gap:25px;
+margin-top:25px;
+flex-wrap:wrap;
+}
+/* KUTULAR */
+
+.service-box{
+background:white;
+padding:30px 20px;
+border-radius:18px;
+font-size:22px;
+font-weight:bold;
+color:#0b1f4d;
+box-shadow:0 12px 25px rgba(0,0,0,0.08);
+transition:0.4s;
+cursor:pointer;
+}
+
+.service-box:hover{
+transform:translateY(-10px) scale(1.03);
+background:linear-gradient(135deg,#0b1f4d,#163a8a);
+color:white;
+}
+
+/* SON 2 KUTU ORTALI */
+
+.last-box{
+justify-self:center;
+transform:translateX(170px);
+}
+
+.last-box:hover{
+transform:translateX(170px) translateY(-10px) scale(1.03);
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:20px;
+padding:20px;
+}
+
+nav{
+text-align:center;
+}
+
+nav a{
+display:inline-block;
+margin:8px;
+}
+
+.services-area{
+padding:60px 20px;
+}
+
+.services-area h2{
+font-size:36px;
+}
+
+.service-text{
+font-size:16px;
+}
+
+.service-grid{
+grid-template-columns:1fr;
+}
+
+.last-row{
+flex-direction:column;
+align-items:center;
+}
+
+.service-box{
+width:100%;
+max-width:340px;
+font-size:18px;
+padding:22px 15px;
+}
+
+}
+
+
+
+
+
+.footer{
+background:#081733;
+color:white;
+margin-top:80px;
+}
+
+.footer-container{
+max-width:1400px;
+margin:auto;
+padding:60px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:40px;
+}
+
+.footer-box h2{
+font-size:32px;
+margin-bottom:18px;
+color:white;
+}
+
+.footer-box h3{
+font-size:24px;
+margin-bottom:18px;
+color:#8faeff;
+}
+
+.footer-box p{
+font-size:17px;
+line-height:1.8;
+color:#d6dfff;
+margin-bottom:12px;
+}
+
+.footer-box a{
+display:block;
+text-decoration:none;
+color:#d6dfff;
+margin-bottom:12px;
+font-size:17px;
+transition:0.3s;
+}
+
+.footer-box a:hover{
+color:white;
+transform:translateX(6px);
+}
+
+.footer-bottom{
+border-top:1px solid rgba(255,255,255,0.12);
+text-align:center;
+padding:22px;
+font-size:15px;
+color:#c7d3ff;
+}
+
+@media(max-width:768px){
+
+body{
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+flex-direction:column;
+gap:18px;
+padding:20px;
+}
+
+.logo{
+font-size:22px;
+gap:10px;
+}
+
+.logo img{
+width:48px;
+height:48px;
+}
+
+nav{
+text-align:center;
+}
+
+nav a{
+display:inline-block;
+margin:8px 10px;
+font-size:16px;
+}
+
+/* HİZMETLER */
+
+.services-area{
+padding:55px 20px;
+}
+
+.services-area h2{
+font-size:36px;
+}
+
+.service-text{
+font-size:16px;
+line-height:1.6;
+margin-bottom:30px;
+}
+
+.service-grid{
+grid-template-columns:1fr;
+gap:18px;
+}
+
+.last-row{
+flex-direction:column;
+align-items:center;
+gap:18px;
+margin-top:18px;
+}
+
+.service-box{
+width:100%;
+max-width:340px;
+font-size:18px;
+padding:22px 15px;
+}
+
+.last-box{
+transform:none;
+}
+
+.last-box:hover{
+transform:translateY(-8px) scale(1.02);
+}
+
+/* FOOTER */
+
+.footer-container{
+padding:45px 20px;
+gap:28px;
+text-align:center;
+}
+
+.footer-box h2{
+font-size:28px;
+}
+
+.footer-box h3{
+font-size:22px;
+}
+
+.footer-box p{
+font-size:16px;
+}
+
+.footer-box a{
+font-size:16px;
+}
+
+.footer-box a:hover{
+transform:none;
+}
+
+.footer-bottom{
+font-size:14px;
+padding:18px;
+}
+
+}
